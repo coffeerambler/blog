@@ -1,0 +1,8 @@
+Coffee Rambler AI app screenshots used on the Coffee Enthusiast tier post.
+All images are first-party UI captures from the coffeerambler/coffee-rambler-ai repo.
+
+enthusiast-cover-chat-beans-stats.jpg  <- preview-phone-trio.png (resized)
+enthusiast-01-diary-and-bean-sheet.jpg <- public/landing/mockup-diary.png + mockup-sheet.png (composited)
+enthusiast-02-recipe-and-palate.jpg    <- public/landing/mockup-suggest.png + hero-palate-hd.webp (composited)
+enthusiast-03-origin-map.jpg           <- public/landing/feature-origin-map-desktop.png (resized)
+enthusiast-04-chat-patterns.jpg        <- public/guides/pattern-analysis/pattern-analysis-demo.jpg
