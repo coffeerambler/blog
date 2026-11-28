@@ -1,0 +1,8 @@
+Coffee Rambler AI app screenshots used on the flavour wheel post.
+All images are first-party UI captures from the coffeerambler/coffee-rambler-ai repo.
+
+flavour-wheel-cover-diary-and-palate.jpg <- public/landing/mockup-diary.png + hero-palate-hd.webp (composited)
+flavour-wheel-01-tasting-notes.jpg       <- frame at 0:12 of public/landing/palate-notes-demo.mp4 (cropped)
+flavour-wheel-02-palate-page.jpg         <- public/landing/palate-notes-demo-poster.jpg (cropped)
+flavour-wheel-03-identified-flavours.jpg <- frame at 0:33 of public/landing/palate-notes-demo.mp4 (cropped)
+flavour-wheel-04-flavour-explorer.jpg    <- frame at 0:39.5 of public/landing/palate-notes-demo.mp4 (cropped)
