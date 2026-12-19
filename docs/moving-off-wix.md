@@ -2,7 +2,7 @@
 
 Follow this in order. Do not change the domain until the preview site in step 3 looks right.
 
-The ten country guides still in review (Burundi, Ecuador, Guatemala, Indonesia, Kenya, Mexico, Papua New Guinea, Rwanda, Uganda, Vietnam) stay unpublished. They are not part of this move. The public world map keeps the eight guides that are already approved.
+All eighteen country guides are approved. The public world map shows every one of them.
 
 `rambler.coffee` is a different domain. Leave it alone.
 
@@ -78,7 +78,7 @@ On the `*.vercel.app` address, click through these and confirm each one loads.
 - `/archive` — category pills and post cards.
 - `/post/what-is-specialty-coffee` — article, photo, related posts.
 - `/brewing-guides` and `/chemex`.
-- `/world-coffee-guide` — map, and these eight names: Bolivia, Brazil, China, Colombia, Costa Rica, El Salvador, Ethiopia, Taiwan.
+- `/world-coffee-guide` — map, and these eighteen names: Bolivia, Brazil, Burundi, China, Colombia, Costa Rica, Ecuador, El Salvador, Ethiopia, Guatemala, Indonesia, Kenya, Mexico, Papua New Guinea, Rwanda, Taiwan, Uganda, Vietnam.
 - `/country-guide-ethiopia` — guide text and growing map.
 - `/harvest-calendar` — month, coloured map, season chart.
 - `/about` and `/privacy`.
@@ -153,7 +153,7 @@ Approving on the Vercel admin publishes the public page on the next load. The ap
 3. Add `OPENAI_API_KEY` to **Preview** as well as **Production**, or **Find 3 ideas** and **Write captions** stay dead on the preview URL.
 4. Leave the Blob token out of `.env.local`. This computer keeps writing files, as it does now.
 
-A new country, with a new map, is still made on this computer and deployed with a commit. The ten guides already in review can be approved from the phone.
+A new country, with a new map, is still made on this computer and deployed with a commit. A guide in review can be approved from the phone.
 
 ### On another device
 
@@ -194,7 +194,7 @@ Nothing is posted until you press Post in X, Facebook, or LinkedIn, or you paste
 
 1. Sign in at the Vercel `/admin` once `BLOB_READ_WRITE_TOKEN` and `OPENAI_API_KEY` are set. This computer still works at `http://127.0.0.1:43127/admin` with `OPENAI_API_KEY` in `.env.local`.
 2. Open **Social**.
-3. Tick a country guide, or search for a blog post. Up to five at a time. Only approved pieces are offered. The ten guides still in review will not appear, and they should not.
+3. Tick a country guide, or search for a blog post. Up to five at a time. Only approved pieces are offered. A guide still in review will not appear, and it should not.
 4. Write the captions. Each one is a short summary plus four hashtags taken from that piece. You can edit the text before you share it.
 5. A country guide’s picture is its growing map. A blog post’s picture is its cover. X, Facebook, and LinkedIn fetch the live page and use its preview. That preview exists only after step 6. A cover you upload on Vercel is stored in the cupboard until you fold it.
 6. Allow pop-ups for the site. Press **X**, **Facebook**, or **LinkedIn**, then press Post in that window.

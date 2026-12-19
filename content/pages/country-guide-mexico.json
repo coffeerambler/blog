@@ -21,6 +21,7 @@
   ],
   "seoTitle": "Mexico | World Coffee Guide",
   "seoDescription": "Mexico coffee guide: Chiapas, Veracruz, Oaxaca, washed arabica, USDA 2026/27 production.",
-  "status": "in_review",
-  "generatedBy": "agent"
+  "status": "approved",
+  "generatedBy": "agent",
+  "approvedAt": "2026-12-19"
 }

@@ -30,7 +30,7 @@ export const ugandaGuide: CountryGuide = {
     { id: "elgon", number: 1, name: "Mount Elgon / Bugisu", species: "arabica", altitude: "1,500–2,200 m", season: "Oct–Feb", notes: "Mbale, Sironko, Kapchorwa and Bududa, where Uganda's washed arabica comes from." },
     { id: "rwenzori", number: 2, name: "Rwenzori", species: "arabica", altitude: "1,400–2,200 m", season: "Oct–Jan", notes: "The Kasese side of the mountains, seen less often than Bugisu." },
     { id: "westnile", number: 3, name: "West Nile", species: "arabica", altitude: "1,200–1,800 m", season: "Oct–Feb", notes: "A small arabica area in Okoro and Zombo." },
-    { id: "central", number: 4, name: "Central", species: "robusta", altitude: "1,000–1,400 m", season: "Oct–Feb", notes: "Native robusta, which makes up most of the national harvest." },
+    { id: "central", number: 4, name: "Central", species: "robusta", altitude: "1,000–1,400 m", season: "Oct–Feb", notes: "Native robusta, which makes up most of the national harvest. Oct–Feb is the main crop here; around Masaka in the south-west the main crop comes mid-year." },
   ],
   sections: [
     {
@@ -41,6 +41,8 @@ export const ugandaGuide: CountryGuide = {
 Most Ugandan robusta is [natural](/archive/the-dry-process-an-introduction-to-natural-coffees). The cherry is dried whole, then hulled and sold, much as it has been for generations. Washed robusta and carefully picked fine robusta lots are becoming more common, and they can be surprisingly clean and sweet, but they are still a small part of the harvest.
 
 [SL14](/archive/coffee-varieties-a-brief-look-at-significant-varieties) and Nyasaland, an old Typica-type variety, are common on Elgon. Robusta, though, is not an import here. It grows wild in Uganda's forests, and the country is one of the places it comes from.
+
+Uganda has two harvests a year, a main crop and a smaller fly crop, and their timing depends on the region. In the centre the main robusta crop runs from about October to February, while around Masaka in the south-west it comes in the middle of the year.
 
 USDA has 7.16 million bags for 2026/27, putting Uganda in the same league as India and well ahead of [Kenya](/country-guide-kenya). Most of that is robusta.`,
     },
@@ -59,7 +61,7 @@ PB — peaberries
 
 Natural arabica is sold as Drugar, short for dry Ugandan arabica, which is a heavier and more rustic cup than washed Bugisu. Robusta is graded by screen, with Screen 18 the largest bean, followed by Screen 15 and Screen 12.
 
-As with other origins, the grade tells you about the size of the bean rather than how it tastes, so for specialty coffee the cup score and the name of the co-op or washing station matter more.`,
+The grade describes the size of the bean rather than how it tastes, so for specialty coffee the cup score and the name of the co-op or washing station matter more.`,
     },
     {
       id: "history",
@@ -68,14 +70,14 @@ As with other origins, the grade tells you about the size of the bean rather tha
 
 For decades the trade was run by a state marketing board, until it was liberalised in the early 1990s. The Uganda Coffee Development Authority then oversaw the industry for over thirty years, until it was dissolved at the end of 2024 and its work was handed to the Ministry of Agriculture, Animal Industry and Fisheries.
 
-Production has climbed steadily as old trees have been replaced and as high robusta prices have encouraged farmers to plant more, and Uganda is now one of the biggest coffee exporters in Africa. Kampala is the capital and Mbale is the main town on Elgon. As Uganda is landlocked, the coffee travels by road and rail to Mombasa before it is shipped, as Rwanda's does.`,
+Production has climbed steadily as old trees have been replaced and as high robusta prices have encouraged farmers to plant more, and Uganda is now generally reported as Africa's largest coffee exporter. Kampala is the capital and Mbale is the main town on Elgon. As Uganda is landlocked, the coffee travels by road and rail to Mombasa before it is shipped, as Rwanda's does.`,
     },
     {
       id: "culture",
       title: "Present-day coffee culture",
       markdown: `Tea is still more popular than coffee in a lot of Ugandan homes, and when coffee is drunk it is often instant, or milky and sweet. Kampala has a growing number of specialty cafés though, and they are proud to serve Bugisu arabica alongside good local robusta.
 
-If you want to get to know the origin, try a washed Elgon next to a washed robusta. They are from the same country but they are very different drinks, and it is a good way to see why robusta deserves more credit than it gets.`,
+If you want to get to know the origin, try a washed Elgon next to a natural robusta. They are from the same country but they are very different drinks, and it is a good way to see why robusta deserves more credit than it gets.`,
     },
   ],
   gallery: [

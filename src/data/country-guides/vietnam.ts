@@ -66,7 +66,7 @@ There are larger screen 18 lots as well. Arabica is sold more like specialty cof
 
 Everything changed after the Đổi Mới reforms of 1986, which allowed private farming and trade. Smallholders and migrants moved into the Central Highlands and planted robusta on a huge scale, and within a generation Vietnam went from a minor producer to the second-largest in the world. It is one of the biggest changes in coffee production of the last century.
 
-Buôn Ma Thuột is the coffee capital and hosts a coffee festival. Most of the coffee leaves through Ho Chi Minh City and Hải Phòng, while Hanoi, the capital, has a café culture all of its own.`,
+Buôn Ma Thuột is the coffee capital and hosts a coffee festival. Most of the coffee leaves through the ports of Ho Chi Minh City, with a much smaller share through Hải Phòng in the north, while Hanoi, the capital, has a café culture all of its own.`,
     },
     {
       id: "culture",
@@ -75,7 +75,7 @@ Buôn Ma Thuột is the coffee capital and hosts a coffee festival. Most of the 
 
 Saigon and Hanoi also have specialty cafés that roast arabica from Lâm Đồng alongside imported Ethiopian and Kenyan coffees, though they are still a small part of how people drink coffee here.
 
-I really like a good washed Cầu Đất, but I also love a cà phê sữa đá when it is made with decent robusta rather than just bitterness. They are completely different drinks, and Vietnam does both well.`,
+A good washed Cầu Đất and a cà phê sữa đá made with decent robusta, rather than just bitterness, are completely different drinks, and Vietnam does both well.`,
     },
   ],
   gallery: [
