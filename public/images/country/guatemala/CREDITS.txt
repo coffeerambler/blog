@@ -1,0 +1,19 @@
+Open-licence photos used on the Guatemala country guide.
+
+guatemala-01-san-martin-harvest.jpg
+  Source: Wikimedia Commons — Guatemala_2011_228_-_San_Martín_Jilotepeque_Coffee_Harvest.jpg
+  Author: Caffe Vita
+  Licence: CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg
+
+guatemala-02-lanquin-drying.jpg
+  Source: Wikimedia Commons — Fresh_harvested_coffee_is_being_dried_in_the_sun_in_Lanquín,_Guatemala.jpg
+  Author: Salix Oculus
+  Licence: CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Fresh_harvested_coffee_is_being_dried_in_the_sun_in_Lanqu%C3%ADn,_Guatemala.jpg
+
+guatemala-03-las-nubes-1875.jpg
+  Source: Wikimedia Commons — Coffee_Harvesting,_Las_Nubes-Guatemala_MET_DP279294.jpg (The Metropolitan Museum of Art)
+  Author: Eadweard Muybridge, 1875
+  Licence: CC0 (public domain)
+  https://commons.wikimedia.org/wiki/File:Coffee_Harvesting,_Las_Nubes-Guatemala_MET_DP279294.jpg

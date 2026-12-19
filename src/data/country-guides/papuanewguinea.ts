@@ -71,12 +71,7 @@ A washed Eastern Highlands lot that has been milled on time can be one of the sw
   gallery: [
     {
       src: "/images/country/papuanewguinea/png-03-bobiufa-picking-2.jpg",
-      alt: "Picking coffee in Bobiufa, Eastern Highlands, 1991",
-    },
-
-    {
-      src: "/images/country/papuanewguinea/png-01-raw-arabica.jpg",
-      alt: "Export sack of Papua New Guinea raw arabica",
+      alt: "Archive photo from 1991: picking coffee in Bobiufa, Eastern Highlands",
     },
   ],
 };

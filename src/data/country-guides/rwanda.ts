@@ -78,14 +78,13 @@ Much of the work at a washing station is sorting cherry by hand, early in the da
       src: "/images/country/rwanda/rwanda-01-maraba-drying.jpg",
       alt: "Raised drying beds at Maraba",
     },
-
     {
       src: "/images/country/rwanda/rwanda-03-cuppers.jpg",
       alt: "Cupping table in Rwanda",
     },
     {
-      src: "/images/country/rwanda/rwanda-06-maraba-chute.jpg",
-      alt: "Washing-station chute at Maraba",
+      src: "/images/country/rwanda/rwanda-06-maraba-sorting.jpg",
+      alt: "Hand-sorting green coffee at Maraba",
     },
   ],
 };

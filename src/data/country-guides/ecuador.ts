@@ -72,17 +72,8 @@ The farms in Loja are small, and a great deal of hand work goes into every lot. 
   ],
   gallery: [
     {
-      src: "/images/country/ecuador/ecuador-02-vilcabamba-trees.jpg",
-      alt: "Coffee in cherry in Vilcabamba, Loja",
-    },
-
-    {
-      src: "/images/country/ecuador/ecuador-01-vilcabamba.jpg",
-      alt: "Path through a Vilcabamba coffee garden",
-    },
-    {
-      src: "/images/country/ecuador/ecuador-04-vilcabamba-1451.jpg",
-      alt: "Staked coffee plot in Vilcabamba",
+      src: "/images/country/ecuador/ecuador-06-pinas-seedlings.jpg",
+      alt: "Coffee seedlings at a support programme for growers in Piñas, El Oro",
     },
     {
       src: "/images/country/ecuador/ecuador-05-vilcabamba-1461.jpg",

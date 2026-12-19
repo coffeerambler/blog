@@ -82,13 +82,16 @@ Guatemala City now has a good number of specialty cafés, and the baristas will 
   ],
   gallery: [
     {
-      src: "/images/country/guatemala/guatemala-02-shade-canopy.jpg",
-      alt: "Canopy of a shade-grown coffee farm in Guatemala",
+      src: "/images/country/guatemala/guatemala-01-san-martin-harvest.jpg",
+      alt: "The day's harvest of coffee cherry in San Martín Jilotepeque",
     },
-
     {
-      src: "/images/country/guatemala/guatemala-03-coffee-blossom.jpg",
-      alt: "Coffee blossom on a Guatemalan hillside",
+      src: "/images/country/guatemala/guatemala-02-lanquin-drying.jpg",
+      alt: "Raking freshly harvested coffee on a drying patio in Lanquín, Alta Verapaz",
+    },
+    {
+      src: "/images/country/guatemala/guatemala-03-las-nubes-1875.jpg",
+      alt: "Coffee harvest at Las Nubes, photographed by Eadweard Muybridge in 1875",
     },
   ],
 };
