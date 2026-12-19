@@ -24,7 +24,7 @@ export const mexicoGuide: CountryGuide = {
     { id: "veracruz", name: "Veracruz", kind: "port", coordinates: [-96.1342, 19.1738] },
   ],
   regionsCaption:
-    "The map shows the main coffee-growing states, though the farms are in the mountains rather than across each whole state. Chiapas grows the most, and the coffee grown at any scale is arabica.",
+    "The map shows the main coffee-growing states, though the farms are in the mountains rather than across each whole state. Chiapas grows the most. Most of the crop is arabica, though robusta is also grown at lower altitudes, mainly in Chiapas, Veracruz and Puebla, much of it for soluble coffee.",
   regions: [
     { id: "chiapas", number: 1, name: "Chiapas", species: "arabica", altitude: "900–1,700 m", season: "Nov–Mar", notes: "The Soconusco and the highlands, which grow most of the national crop." },
     { id: "veracruz", number: 2, name: "Veracruz", species: "arabica", altitude: "1,000–1,600 m", season: "Nov–Mar", notes: "Coatepec, Huatusco and Córdoba, one of the oldest coffee areas." },
@@ -39,22 +39,24 @@ export const mexicoGuide: CountryGuide = {
       title: "Common processes",
       markdown: `Most Mexican coffee is [washed](/archive/coffee-processing-methods-from-cherry-to-green-bean), usually at small wet mills on or near the farm, and dried on patios or sometimes raised beds. Honey and natural lots are becoming more common in specialty, as they are in [Guatemala](/country-guide-guatemala) next door, but washed coffee is still what Mexico is known for.
 
-Much of the coffee is grown under shade by smallholders who have never been able to afford much fertiliser, and Mexico is one of the largest producers of certified organic coffee in the world.
+Much of the coffee is grown under shade by smallholders who use few chemical inputs, and Mexico is one of the largest producers of certified organic coffee in the world.
 
 Leaf rust hit Mexico hard in the 2010s, and many farmers replanted with resistant varieties such as Marsellesa and Catimors because they survived. Typica and Bourbon are still grown on higher plots, and a bag of Mexican coffee is often a mix of [varieties](/archive/coffee-varieties-a-brief-look-at-significant-varieties) from many small farms.
 
-USDA has 4.14 million bags for 2026/27, which makes Mexico a sizeable origin, though still a little smaller than Honduras.`,
+USDA has 4.14 million bags for 2026/27, which makes Mexico a sizeable origin, though still smaller than Honduras.`,
     },
     {
       id: "grading",
       title: "Grading",
-      markdown: `Mexican coffee is graded by altitude, in a similar way to [Guatemala](/country-guide-guatemala) and [Costa Rica](/country-guide-costarica). The classifications are roughly as follows:
+      markdown: `Mexican coffee is graded by altitude, in a similar way to [Guatemala](/country-guide-guatemala) and [Costa Rica](/country-guide-costarica). The main grades are:
 
-SHG, Strictly High Grown — grown above about 1,700 metres
+SHG, Strictly High Grown — the highest-grown coffee, and the grade most export lots from Chiapas and Oaxaca carry
 
-HG, High Grown — grown between about 1,000 and 1,600 metres
+HG, High Grown — coffee grown lower down the mountains
 
 Prime Washed — the lower-grown washed coffee
+
+Exporters do not all draw the altitude lines in the same place, so treat the grade as a rough guide to height.
 
 You may also see older names like Altura, meaning high-grown, on bags from Coatepec or Pluma. As always, the grade tells you where the coffee grew rather than how it tastes, and for specialty coffee the region, the farm or co-op and the cup score tell you more.`,
     },
@@ -70,9 +72,9 @@ Veracruz is the historic coffee port, and Tapachula is the coffee town of Chiapa
     {
       id: "culture",
       title: "Present-day coffee culture",
-      markdown: `Café de olla is the traditional cup, brewed in a clay pot with piloncillo, an unrefined cane sugar, and cinnamon. Day to day, a lot of people drink instant or a dark espresso, but Mexico City now has a real specialty coffee scene, and its cafés serve coffee from Oaxaca, Chiapas and Veracruz with real pride.
+      markdown: `Café de olla is the traditional cup, brewed in a clay pot with piloncillo, an unrefined cane sugar, and cinnamon. Day to day, a lot of people drink instant or a dark espresso, but Mexico City now has a lively specialty coffee scene, and its cafés serve coffee from Oaxaca, Chiapas and Veracruz with real pride.
 
-I have had washed lots from Pluma Hidalgo that were far sweeter and brighter than the mild Mexican reputation would suggest. I have also had plenty of chocolate and nut coffees that were simply good in a blend, and there is nothing wrong with that.`,
+Washed lots from Pluma Hidalgo and high Chiapas can be far sweeter and brighter than Mexico's mild reputation suggests. Plenty of Mexican coffee is simply chocolatey and nutty and good in a blend, and there is nothing wrong with that.`,
     },
   ],
   gallery: [

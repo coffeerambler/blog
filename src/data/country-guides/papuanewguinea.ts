@@ -47,7 +47,7 @@ Rain during the harvest is the usual problem. When cherry waits too long before 
     {
       id: "grading",
       title: "Grading",
-      markdown: `Papua New Guinea coffee is graded by where it comes from as well as by bean size and defects. Plantation and estate coffee is sorted into grades such as AA, A and X, with A the most common good export grade and X a lower, mixed grade.
+      markdown: `Papua New Guinea coffee is graded by where it comes from as well as by bean size and defects. Plantation and estate coffee is sorted into grades such as AA, A, AB, B and X, with peaberries sold as PB. A is the most common good export grade and X a lower, mixed grade.
 
 Smallholder coffee that has been processed and sorted to a high standard is sold as PSC, Premium Smallholder Coffee, and lower smallholder grades are sold under a Y grade. A lot of what you see on menus is still sold as A or PSC rather than by farm, though the better importers now name the mill or the district as well.`,
     },
@@ -65,7 +65,7 @@ USDA puts production at around 800,000 bags for 2026/27, a little under [Kenya](
       title: "Present-day coffee culture",
       markdown: `Kopi is often drunk as instant, or as a dark roast with plenty of sugar. Goroka and Mount Hagen are busy coffee towns during the harvest, with mills and buyers everywhere, but they are not café cities, and a lot of the best coffee leaves the country.
 
-A washed Eastern Highlands lot that has been milled on time can be one of the sweetest coffees in the Pacific. If the parchment was left sitting in the wet, you will taste that too. I would much rather drink an honest, clean mill coffee than one sold as "wild PNG" that is really just cherry that waited too long.`,
+A washed Eastern Highlands lot that has been milled on time can be one of the sweetest coffees in the Pacific. If the parchment was left sitting in the wet, you will taste that too. An honest, clean mill coffee is usually a better buy than one sold as "wild PNG" that is really just cherry that waited too long.`,
     },
   ],
   gallery: [

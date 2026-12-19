@@ -52,25 +52,25 @@ USDA does not give Rwanda its own line in ${USDA_COFFEE_CIRCULAR_MD}. Its PSD se
       title: "Grading",
       markdown: `Rwandan coffee is graded by screen size and by the number of defects in a sample, rather than by altitude. The fully washed coffee is sorted into grades, with A1 the top export grade of large, clean beans, followed by lower grades with smaller beans or more defects. Peaberries are separated out and sold on their own.
 
-As with other origins, the grade tells you about the beans rather than the flavour. Most specialty buyers cup every lot and buy by score and by washing station, so you will usually see a station name and a cup score on the bag rather than a grade.`,
+The grade describes the beans, not the flavour. Most specialty buyers cup every lot and buy by score and by washing station, so you will usually see a station name and a cup score on the bag rather than a grade.`,
     },
     {
       id: "history",
       title: "Historical development",
       markdown: `German missionaries brought coffee to Rwanda in the early twentieth century, and the Belgian colonial government later made smallholders plant it as a cash crop. That is how Bourbon came to be grown on so many small hillside plots. For decades most of it was sold as cheap, semi-washed coffee with little reward for quality.
 
-The industry was devastated in 1994 and had to be rebuilt. In the early 2000s, development projects and the government backed new washing stations, and the number grew from a handful to hundreds. In 2008 Rwanda became the first African country to hold a Cup of Excellence competition, which brought specialty buyers to the country and gave farmers a reason to pick only ripe cherry.
+In 1994 the genocide against the Tutsi killed an estimated 800,000 to one million people in about a hundred days. It left the country, and its coffee industry with it, in ruins, and the industry had to be rebuilt almost from nothing. In the early 2000s, development projects and the government backed new washing stations, and the number grew from a handful to hundreds. In 2008 Rwanda became the first African country to hold a Cup of Excellence competition, which brought specialty buyers to the country and gave farmers a reason to pick only ripe cherry.
 
 The National Agricultural Export Development Board, NAEB, still oversees the trade. Most farms are still tiny, often just a few hundred trees, and it is the quality of the cup rather than the size of the harvest that has put Rwanda on the map.`,
     },
     {
       id: "culture",
       title: "Present-day coffee culture",
-      markdown: `Tea is still the more common drink in Rwanda, and as with most coffee producing countries, the best coffee is exported. Coffee drinking is growing though, particularly in Kigali, where there are now specialty cafés serving Rwandan coffee from named stations, and the baristas will talk about Nyamasheke and Huye just as a London café would.
+      markdown: `Tea is still the more common drink in Rwanda, and as in most coffee-producing countries, the best coffee is exported. Coffee drinking is growing though, particularly in Kigali, where there are now specialty cafés serving Rwandan coffee from named stations, and baristas who can talk you through the differences between Nyamasheke and Huye.
 
 Rwanda is landlocked, so coffee travels by road to Mombasa or Dar es Salaam before it is shipped. That adds time and cost, and it is one reason Rwandan lots can take a while to reach roasters after the harvest.
 
-If you visit during the harvest, try to see a washing station early in the day. Watching the cherry being sorted by hand will tell you a lot about why a clean Rwandan coffee costs what it does.`,
+Much of the work at a washing station is sorting cherry by hand, early in the day, and that hand work is a large part of why a clean Rwandan coffee costs what it does.`,
     },
   ],
   gallery: [

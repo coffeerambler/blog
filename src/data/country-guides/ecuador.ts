@@ -26,7 +26,7 @@ export const ecuadorGuide: CountryGuide = {
   legendArabica: "Arabica (Loja, El Oro, Pichincha, Imbabura, Zamora)",
   legendRobusta: "Robusta (Napo, Orellana)",
   regionsCaption:
-    "The map shows the main coffee provinces, with the Galápagos left off so the mainland fits. Loja is the arabica region most people know, while Napo and Orellana grow robusta in the Amazon.",
+    "The map shows the main coffee provinces, with the Galápagos left off so the mainland fits. Loja is the arabica region most people know, while Napo and Orellana grow robusta in the Amazon. Manabí on the coast and Sucumbíos in the Amazon also grow a good deal of coffee but are not shown.",
   regions: [
     { id: "loja", number: 1, name: "Loja", species: "arabica", altitude: "1,200–2,000 m", season: "Jun–Sep", notes: "The far south, and where most of the specialty coffee comes from." },
     { id: "elor", number: 2, name: "El Oro / Zaruma", species: "arabica", altitude: "1,000–1,800 m", season: "Jun–Sep", notes: "Old gold-mining hills around Zaruma that also grow coffee." },
@@ -42,9 +42,9 @@ export const ecuadorGuide: CountryGuide = {
       title: "Common processes",
       markdown: `Most of the arabica from Loja and the rest of the Andes is [washed](/archive/coffee-processing-methods-from-cherry-to-green-bean). Farms are small, so the coffee is often pulped and fermented on the farm itself and dried on patios or raised beds. Honey and [natural](/archive/the-dry-process-an-introduction-to-natural-coffees) lots are becoming more common in specialty, especially from farms that compete for higher prices.
 
-Typica and Caturra are still what most farmers grow. Sidra is the variety you will see on more expensive menus. It was long thought to be a cross between Typica and Bourbon, but genetic testing has shown it is actually related to Ethiopian landrace coffees. It can taste wonderfully floral, but it is still a small part of the harvest.
+Typica and Caturra are still what most farmers grow. Sidra is the variety you will see on more expensive menus. It was long thought to be a cross between Typica and Bourbon, but genetic testing suggests it is actually related to Ethiopian landrace coffees. It can taste wonderfully floral, but it is still a small part of the harvest.
 
-The robusta grown in Napo and Orellana is a different drink, mostly used at home and in instant coffee. Ecuador also imports robusta for its instant coffee factories. USDA's figure of 350,000 bags for 2026/27 covers both species, which is tiny next to [Colombia](/country-guide-colombia).`,
+The robusta grown in the Amazon provinces of Sucumbíos, Orellana and Napo is a different drink, mostly used at home and in instant coffee. Ecuador also imports robusta for its instant coffee factories. USDA's figure of 350,000 bags for 2026/27 covers both species, which is tiny next to [Colombia](/country-guide-colombia).`,
     },
     {
       id: "grading",
@@ -56,18 +56,18 @@ Taza Dorada, the national cup competition, has done a lot to make this happen. W
     {
       id: "history",
       title: "Historical development",
-      markdown: `Coffee was grown in Ecuador from the nineteenth century, but it never became the national crop in the way that cocoa, bananas and later oil did. Production was much larger in the 1980s than it is today, and then fell a long way as prices dropped and farmers moved to other crops.
+      markdown: `Coffee reached Ecuador in the nineteenth century, first around Jipijapa in Manabí on the coast, which is still one of the largest coffee provinces and grows both lowland arabica and robusta. But coffee never became the national crop in the way that cocoa, bananas and later oil did. Production was much larger in the 1980s than it is today, and then fell a long way as prices dropped and farmers moved to other crops.
 
-Since then, specialty buyers have found Loja and the other highland regions, and quality has been climbing. Figures from Ecuador's own coffee bodies do not always match USDA's, but I use USDA here to keep the numbers comparable with the other guides.
+Since then, specialty buyers have found Loja and the other highland regions, and quality has been climbing. Figures from Ecuador's own coffee bodies do not always match USDA's, but this guide uses USDA's to keep the numbers comparable with the other guides.
 
 Guayaquil is the main port. Quito is the capital and has a good café scene, but the farms are mostly to the south and west of the city.`,
     },
     {
       id: "culture",
       title: "Present-day coffee culture",
-      markdown: `Café pasado, a strong coffee concentrate that is diluted with hot water or milk, is the traditional cup, though instant and sweet dark roasts are what most people drink day to day. Quito has specialty cafés now, and they are proud to serve Loja coffee, though a lot of what the country drinks is still imported, which is a strange thing in a producing country.
+      markdown: `Café pasado, a strong coffee concentrate that is diluted with hot water or milk, is the traditional cup, though instant and sweet dark roasts are what most people drink day to day. Quito has specialty cafés now, and they are proud to serve Loja coffee, though a lot of what the country drinks is still imported, even though it grows its own.
 
-If you travel to Loja during the harvest you will see how small the farms are and how much work goes into every lot. It will never be a large origin, but it is one well worth ordering.`,
+The farms in Loja are small, and a great deal of hand work goes into every lot. It will never be a large origin, but it is one well worth ordering.`,
     },
   ],
   gallery: [
